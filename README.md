@@ -1,10 +1,5 @@
 # ⏱️ Simple Timer for Windows
 
-![Python](https://shields.io)
-![Flet](https://shields.io)
-![Platform](https://shields.io)
-![License](https://shields.io)
-
 Минималистичное десктопное приложение-таймер для Windows с темной темой, написанное на Python с использованием фреймворка Flet.
 
 ## 📸 Скриншоты
